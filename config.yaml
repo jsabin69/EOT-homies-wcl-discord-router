@@ -1,4 +1,4 @@
-guild_id: 835572
+guild_id: 833961
 # Team feeds are separate from the parent; first team wins on duplicate IDs.
 teams:
   - name: T-Epoch of Thought
